@@ -1,2 +1,4 @@
 /.vscode
 .env
+secret.key
+passwords.json
